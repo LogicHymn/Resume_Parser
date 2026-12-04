@@ -1,0 +1,5 @@
+.env
+.venv
+resumes/
+resume_ranking.csv
+__pycache__/
